@@ -4,6 +4,14 @@ Deterministic **AI prompt & local-model regression PR gate** with GitHub Actions
 
 > Built in pure Python 3.10+ stdlib (zero runtime dependencies). Works with any OpenAI-compatible `/v1/chat/completions` endpoint (`llama-server`, Ollama, Strata, vLLM, OpenRouter, OpenAI).
 
+## Live Demo: Blocked Pull Request
+
+See **[Pull Request #1 (`demo: tighten system prompt`)](https://github.com/somsom786/eval-gate/pull/1)** — a real prompt-shortening PR tested on local `Qwen4-35B-A3B-Balanced` where EvalGate automatically posted the regression diff comment and blocked the merge (`exit 1`):
+
+![EvalGate blocking PR #1 on GitHub Actions](docs/pr_blocked_demo.png)
+
+![EvalGate offline interactive HTML diff report](docs/report_desktop.png)
+
 ## Why This Exists
 
 Prompt edits and model swaps frequently look better in interactive chat while silently breaking production JSON parsers, tool-call schemas, or latency budgets.
